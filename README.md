@@ -10,6 +10,8 @@ This project provides a Cloudflare Worker to parse `.eml` email files into struc
 
 ## Usage, Development & Testing
 
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/DavidJKTofan/cf-eml-json-parser)
+
 ### Frontend
 
 Open your deployed Worker in a browser and drag-and-drop a `.eml` file. Copy JSON using the _"Copy JSON"_ button.
